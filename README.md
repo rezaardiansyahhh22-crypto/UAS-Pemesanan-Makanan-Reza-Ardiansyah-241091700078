@@ -49,5 +49,3 @@ Website ini merupakan simulasi pembelajaran. Struk yang ditampilkan bukan bukti 
 - NIM: 241091700078
 - Tema: Nomor 22 — Website Menu dan Pemesanan Makanan Online
 
-## Dokumentasi
-Tambahkan screenshot website dan tautan video demonstrasi UAS setelah dibuat.
